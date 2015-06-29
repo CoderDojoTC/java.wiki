@@ -10,12 +10,14 @@ You will need the following:
 
     An open source IDE (Integrated Development Environment). This is what you will use to write your code, run your tests, and create your java application.
 
-* Android SDK (Software Development Kit) - https://developer.android.com/sdk/index.html
-    The Android development platform. You will need this to create Android compatible applications
-
 * Java 8 SDK - http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
     This is the Java software development platform. You need this to write Java applications
 
 * libgdx.jar - located in the tools directory
-    This is the version of the libGDX platform that we are using to develop java games.
+    This is the version of the libGDX platform that we are using to develop java games. Download it to your computer.
+
+* Optional - Android SDK (Software Development Kit) - https://developer.android.com/sdk/index.html
+    The Android development platform. You will need this if you want to create Android compatible applications
+
+Once you have all of the tools installed
 
