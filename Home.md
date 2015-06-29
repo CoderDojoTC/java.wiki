@@ -21,7 +21,7 @@ You will need the following:
 * Optional - Android SDK (Software Development Kit) - https://developer.android.com/sdk/index.html
     The Android development platform. You will need this if you want to create Android compatible applications.  Download and unzip to the `tools` folder created above.
 
-Once you have all of the tools installed, if you are using Eclipse, start Eclipse and specify `<user_home>/dev/src/workspace' as the workspace.
+Once you have all of the tools installed, if you are using Eclipse, start Eclipse and specify `<user_home>/dev/src/workspace` as the workspace.
 
 If you are doing the Zombie Bird tutorial, read the project set-up described, and HAVE FUN!
 
